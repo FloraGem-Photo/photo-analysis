@@ -2,5 +2,5 @@ git init              # si ce n’est pas déjà un dépôt git
 git add .
 git commit -m "Initial commit"
 git branch -M main    # optionnel, pour utiliser 'main'
-git remote add origin <URL-de-ton-depot-github>
+git remote add origin <https://github.com/FloraGem-Photo/photo-analysis/blob/main/photo>
 git push -u origin main
